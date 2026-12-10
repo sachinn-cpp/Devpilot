@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# SQLite databases and temporary files
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/*.sqlite
+data/*.sqlite3
+data/backups/
+
+# Generated reports
+reports/*.html
+reports/*.md
+reports/*.json
+
+# Build outputs and executables
+dist/
+build/
+web/dist/
+web/.vite/
+*.exe
+*.blob
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
